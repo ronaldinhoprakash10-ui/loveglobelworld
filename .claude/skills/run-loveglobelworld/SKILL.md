@@ -28,13 +28,12 @@ Screenshots go to `/tmp/shots/`; look at them, because it can't judge the 3D sce
 ## Publish
 
 GitHub Pages serves the `main` branch at
-https://loveglobalworld.com/ (set by the `CNAME` file; it needs the domain
-registered and its DNS pointed at GitHub Pages). A push to `main` goes live.
+https://ronaldinhoprakash10-ui.github.io/loveglobelworld/. A push to `main` goes live.
 
 ## Gotchas
 
 - Use `http.server`, and keep every link relative: without the custom domain
   the site sits under `/loveglobelworld/`, where a path starting with `/` breaks.
 - `index.html` has the full live address in its `canonical` and `og:` tags.
-  Change them with `CNAME` if the domain changes.
+  Change them when a `CNAME` file adds a custom domain.
 - Without a graphics chip the 3D scenes run slowly. That is the test machine, not a bug.
